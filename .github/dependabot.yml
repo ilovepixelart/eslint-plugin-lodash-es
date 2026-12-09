@@ -11,6 +11,17 @@ updates:
       # typescript fails npm ci with ERESOLVE. Remove once that range widens.
       - dependency-name: "typescript"
         versions: [">=6.1.0"]
+      # @stylistic/eslint-plugin 6 enables list-style and operator-linebreak
+      # checks that report 269 errors on the current source. Remove together
+      # with the reformat.
+      - dependency-name: "@stylistic/eslint-plugin"
+        versions: [">=6.0.0"]
+      # vitest 5 requires Node ^22.12.0 || ^24.0.0 || >=26.0.0 and CI still
+      # tests Node 20.x. Remove when 20.x leaves the matrix.
+      - dependency-name: "vitest"
+        versions: [">=5.0.0"]
+      - dependency-name: "@vitest/coverage-v8"
+        versions: [">=5.0.0"]
     commit-message:
       prefix: "Update dependencies"
     pull-request-branch-name:
