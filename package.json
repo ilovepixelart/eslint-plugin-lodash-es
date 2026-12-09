@@ -88,5 +88,13 @@
   },
   "np": {
     "publish": false
+  },
+  "overrides": {
+    "ignore-walk": {
+      "minimatch": "11.0.10"
+    },
+    "external-editor": {
+      "tmp": "0.2.7"
+    }
   }
 }
