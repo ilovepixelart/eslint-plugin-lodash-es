@@ -90,8 +90,10 @@
     "publish": false
   },
   "overrides": {
-    "np": {
-      "minimatch": "11.0.10",
+    "ignore-walk": {
+      "minimatch": "11.0.10"
+    },
+    "external-editor": {
       "tmp": "0.2.7"
     }
   }
