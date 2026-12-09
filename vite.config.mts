@@ -5,6 +5,8 @@ export default defineConfig({
     include: ['tests/**/*.test.ts'],
     name: 'node',
     environment: 'node',
+    // tests/performance reads the heap after a forced collection
+    execArgv: ['--expose-gc'],
     coverage: {
       provider: 'v8',
       reporter: ['text', 'json', 'html', 'lcov'],
