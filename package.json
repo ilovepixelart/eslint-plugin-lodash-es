@@ -88,5 +88,11 @@
   },
   "np": {
     "publish": false
+  },
+  "overrides": {
+    "np": {
+      "minimatch": "11.0.10",
+      "tmp": "0.2.7"
+    }
   }
 }
