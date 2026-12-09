@@ -7,6 +7,10 @@ updates:
       day: "monday"
     ignore:
       - dependency-name: "sort-keys"
+      # typescript-eslint declares peer typescript ">=4.8.4 <6.1.0"; a newer
+      # typescript fails npm ci with ERESOLVE. Remove once that range widens.
+      - dependency-name: "typescript"
+        versions: [">=6.1.0"]
     commit-message:
       prefix: "Update dependencies"
     pull-request-branch-name:
