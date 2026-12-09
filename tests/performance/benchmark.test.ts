@@ -234,6 +234,12 @@ describe('performance benchmarks', () => {
 
   describe('memory usage tests', () => {
     it('should not leak memory during repeated transformations', { timeout: 30000 }, () => {
+      // Without a collection before each reading the test measures garbage that
+      // has not been collected yet, which varies from run to run.
+      const collect = globalThis.gc
+      if (!collect) throw new Error('This test needs --expose-gc (test.execArgv in vite.config.mts)')
+
+      collect()
       const initialMemory = process.memoryUsage().heapUsed
 
       // Run many transformations
@@ -249,13 +255,9 @@ describe('performance benchmarks', () => {
             },
           ],
         })
-
-        // Force garbage collection every 100 iterations
-        if (i % 100 === 0 && globalThis.gc) {
-          globalThis.gc()
-        }
       }
 
+      collect()
       const finalMemory = process.memoryUsage().heapUsed
       const memoryIncrease = finalMemory - initialMemory
       const memoryIncreaseMB = memoryIncrease / 1024 / 1024
