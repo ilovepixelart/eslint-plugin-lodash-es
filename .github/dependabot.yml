@@ -30,3 +30,14 @@ updates:
       all-dependencies:
         patterns:
           - "*"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    commit-message:
+      prefix: "Update dependencies"
+    groups:
+      actions:
+        patterns:
+          - "*"

@@ -8,17 +8,21 @@ on:
     types:
       - published
 
+# The job commits the regenerated CHANGELOG.md to main.
+permissions:
+  contents: write
+
 jobs:
   changelog:
     name: Update changelog
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           ref: main
       - name: Changelog
-        uses: rhysd/changelog-from-release/action@v3
+        uses: rhysd/changelog-from-release/action@78b335bb7d059f35ad04c5428d50711726feee50 # v3.9.1
         with:
           file: CHANGELOG.md
           github_token: ${{ secrets.GITHUB_TOKEN }}
