@@ -232,7 +232,7 @@ export class CommonTestPatterns {
   ): () => void {
     return () => {
       const namespaceInput = transformation.input.replace(
-        new RegExp(`\\b${transformation.function}\\(`),
+        new RegExp(String.raw`\b${transformation.function}\(`),
         `_.${transformation.function}(`,
       )
 
