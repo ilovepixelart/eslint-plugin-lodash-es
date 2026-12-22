@@ -1,3 +1,11 @@
+<a id="v1.2.3"></a>
+# [v1.2.3](https://github.com/ilovepixelart/eslint-plugin-lodash-es/releases/tag/v1.2.3) - 2026-12-22
+
+Use raw template literals for dynamically constructed regular expressions, preserving pattern matching and escaping. ([#67](https://github.com/ilovepixelart/eslint-plugin-lodash-es/issues/67))
+
+[Changes][v1.2.3]
+
+
 <a id="v1.2.2"></a>
 # [v1.2.2](https://github.com/ilovepixelart/eslint-plugin-lodash-es/releases/tag/v1.2.2) - 2026-12-21
 
@@ -209,6 +217,7 @@ https://github.com/ilovepixelart/eslint-plugin-lodash-es/compare/62ffd58aa10c5f1
 [Changes][v0.1.1]
 
 
+[v1.2.3]: https://github.com/ilovepixelart/eslint-plugin-lodash-es/compare/v1.2.2...v1.2.3
 [v1.2.2]: https://github.com/ilovepixelart/eslint-plugin-lodash-es/compare/v1.2.1...v1.2.2
 [v1.2.1]: https://github.com/ilovepixelart/eslint-plugin-lodash-es/compare/v1.2.0...v1.2.1
 [v1.2.0]: https://github.com/ilovepixelart/eslint-plugin-lodash-es/compare/v1.1.0...v1.2.0
