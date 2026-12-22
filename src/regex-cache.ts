@@ -17,7 +17,7 @@ export class RegexCache {
 
     if (!this.cache.has(key)) {
       this.ensureCacheSpace()
-      this.cache.set(key, new RegExp(`\\b${this.escapeRegex(importName)}\\.(\\w{1,50})`, 'g'))
+      this.cache.set(key, new RegExp(String.raw`\b${this.escapeRegex(importName)}\.(\w{1,50})`, 'g'))
     }
 
     return this.cache.get(key)!
@@ -31,7 +31,7 @@ export class RegexCache {
 
     if (!this.cache.has(key)) {
       this.ensureCacheSpace()
-      this.cache.set(key, new RegExp(`(?<!\\.)\\b${this.escapeRegex(localName)} {0,10}\\(`, 'g'))
+      this.cache.set(key, new RegExp(String.raw`(?<!\.)\b${this.escapeRegex(localName)} {0,10}\(`, 'g'))
     }
 
     return this.cache.get(key)!
@@ -45,7 +45,7 @@ export class RegexCache {
 
     if (!this.cache.has(key)) {
       this.ensureCacheSpace()
-      this.cache.set(key, new RegExp(`^${this.escapeRegex(functionName)} {0,10}\\((.{0,1000})\\)$`, 's'))
+      this.cache.set(key, new RegExp(String.raw`^${this.escapeRegex(functionName)} {0,10}\((.{0,1000})\)$`, 's'))
     }
 
     return this.cache.get(key)!
@@ -59,7 +59,7 @@ export class RegexCache {
 
     if (!this.cache.has(key)) {
       this.ensureCacheSpace()
-      this.cache.set(key, new RegExp(`^[\\w$]{1,50}\\.${this.escapeRegex(functionName)} {0,10}\\((.{0,1000})\\)$`, 's'))
+      this.cache.set(key, new RegExp(String.raw`^[\w$]{1,50}\.${this.escapeRegex(functionName)} {0,10}\((.{0,1000})\)$`, 's'))
     }
 
     return this.cache.get(key)!
