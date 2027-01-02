@@ -74,7 +74,7 @@
     "open-cli": "9.0.0",
     "pkgroll": "2.29.1",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.77.0",
+    "typescript-eslint": "8.79.0",
     "vitest": "4.1.12"
   },
   "peerDependencies": {
